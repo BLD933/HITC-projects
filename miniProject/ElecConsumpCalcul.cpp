@@ -15,6 +15,7 @@ int main() {
 
     printf("The cost of electricity  consumption is: %.3f\n",c);
     printf("HELLo");
+    printf("1");
     system("pause");
     return 0;
 }
